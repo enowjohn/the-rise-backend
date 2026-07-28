@@ -1,0 +1,457 @@
+{
+  "hotlines": [
+    {
+      "id": "us-rainn",
+      "region": "Americas",
+      "country": "United States",
+      "name": "National Sexual Assault Hotline (RAINN)",
+      "phone": "800-656-4673",
+      "phoneDisplay": "800.656.HOPE (4673)",
+      "text": "Text HOPE to 64673",
+      "chat": "https://hotline.rainn.org",
+      "hours": "24/7, free & confidential",
+      "emergency": "911"
+    },
+    {
+      "id": "uk-refuge",
+      "region": "Europe",
+      "country": "United Kingdom",
+      "name": "National Domestic Abuse Helpline (Refuge)",
+      "phone": "0808 2000 247",
+      "phoneDisplay": "0808 2000 247",
+      "text": null,
+      "chat": "https://www.nationaldahelpline.org.uk",
+      "hours": "24/7, free & confidential",
+      "emergency": "999"
+    },
+    {
+      "id": "eu-116016",
+      "region": "Europe",
+      "country": "European Union (harmonised)",
+      "name": "EU Helpline for Victims of Violence Against Women",
+      "phone": "116 016",
+      "phoneDisplay": "116 016",
+      "text": null,
+      "chat": "https://ec.europa.eu",
+      "hours": "Availability varies by member state",
+      "emergency": "112"
+    },
+    {
+      "id": "za-gbvcc",
+      "region": "Africa",
+      "country": "South Africa",
+      "name": "Gender-Based Violence Command Centre",
+      "phone": "0800 428 428",
+      "phoneDisplay": "0800 428 428 (0800 GBV GBV)",
+      "text": "SMS 'help' to 31531",
+      "chat": "*120*7867# (USSD, free)",
+      "hours": "24/7, free & confidential",
+      "emergency": "10111"
+    },
+    {
+      "id": "dz-women-distress",
+      "region": "Africa",
+      "country": "Algeria",
+      "name": "National Line for Women in Distress",
+      "phone": "+213 23 49 98 04",
+      "phoneDisplay": "+213 23 49 98 04",
+      "text": null,
+      "chat": null,
+      "hours": "National hotline",
+      "emergency": "14"
+    },
+    {
+      "id": "eg-women-complaint",
+      "region": "Africa",
+      "country": "Egypt",
+      "name": "National Women's Complaint Office",
+      "phone": "15115",
+      "phoneDisplay": "15115",
+      "text": null,
+      "chat": null,
+      "hours": "National hotline",
+      "emergency": "122"
+    },
+    {
+      "id": "ma-maroc-ecoute",
+      "region": "Africa",
+      "country": "Morocco",
+      "name": "Maroc Écoute",
+      "phone": "8350",
+      "phoneDisplay": "8350",
+      "text": null,
+      "chat": null,
+      "hours": "24/7, free",
+      "emergency": "190"
+    },
+    {
+      "id": "tn-sos-tunis",
+      "region": "Africa",
+      "country": "Tunisia",
+      "name": "SOS Tunis",
+      "phone": "+216 71 783 888",
+      "phoneDisplay": "(71) 783 888",
+      "text": null,
+      "chat": null,
+      "hours": "Support hotline",
+      "emergency": "190"
+    },
+    {
+      "id": "ng-gbv-helpline",
+      "region": "Africa",
+      "country": "Nigeria",
+      "name": "Report GBV Helpline",
+      "phone": "0800 3333 3333",
+      "phoneDisplay": "0800 3333 3333",
+      "text": null,
+      "chat": null,
+      "hours": "24/7",
+      "emergency": "112"
+    },
+    {
+      "id": "gh-mental-health-gbv",
+      "region": "Africa",
+      "country": "Ghana",
+      "name": "Mental Health Authority GBV Line",
+      "phone": "0800 678 678",
+      "phoneDisplay": "0800 678 678",
+      "text": null,
+      "chat": null,
+      "hours": "GBV support line",
+      "emergency": "191"
+    },
+    {
+      "id": "bj-green-line",
+      "region": "Africa",
+      "country": "Benin",
+      "name": "Green Line",
+      "phone": "7344",
+      "phoneDisplay": "7344",
+      "text": null,
+      "chat": null,
+      "hours": "Support hotline",
+      "emergency": "117"
+    },
+    {
+      "id": "lr-gbv-center",
+      "region": "Africa",
+      "country": "Liberia",
+      "name": "GBV National Call Center",
+      "phone": "116",
+      "phoneDisplay": "116",
+      "text": null,
+      "chat": null,
+      "hours": "24/7",
+      "emergency": "911"
+    },
+    {
+      "id": "sn-child-gbv",
+      "region": "Africa",
+      "country": "Senegal",
+      "name": "Child & GBV Hotline",
+      "phone": "116",
+      "phoneDisplay": "116",
+      "text": null,
+      "chat": null,
+      "hours": "Child & GBV support",
+      "emergency": "17"
+    },
+    {
+      "id": "ke-gbv-helpline",
+      "region": "Africa",
+      "country": "Kenya",
+      "name": "National GBV Helpline",
+      "phone": "1195",
+      "phoneDisplay": "1195",
+      "text": null,
+      "chat": null,
+      "hours": "24/7",
+      "emergency": "999"
+    },
+    {
+      "id": "et-awsad",
+      "region": "Africa",
+      "country": "Ethiopia",
+      "name": "AWSAD Helpline",
+      "phone": "+251 116 672 290",
+      "phoneDisplay": "+251 116 672 290",
+      "text": null,
+      "chat": null,
+      "hours": "Support hotline",
+      "emergency": "911"
+    },
+    {
+      "id": "ug-gbv-helpline",
+      "region": "Africa",
+      "country": "Uganda",
+      "name": "GBV Helpline",
+      "phone": "0800 200 250",
+      "phoneDisplay": "0800 200 250",
+      "text": null,
+      "chat": null,
+      "hours": "GBV support",
+      "emergency": "999"
+    },
+    {
+      "id": "rw-gbv-hotline",
+      "region": "Africa",
+      "country": "Rwanda",
+      "name": "GBV Hotline",
+      "phone": "3512",
+      "phoneDisplay": "3512",
+      "text": null,
+      "chat": null,
+      "hours": "24/7",
+      "emergency": "112"
+    },
+    {
+      "id": "bw-women-against-rape",
+      "region": "Africa",
+      "country": "Botswana",
+      "name": "Women Against Rape",
+      "phone": "0800 600 387",
+      "phoneDisplay": "0800 600 387",
+      "text": null,
+      "chat": null,
+      "hours": "Support hotline",
+      "emergency": "999"
+    },
+    {
+      "id": "zw-musasa",
+      "region": "Africa",
+      "country": "Zimbabwe",
+      "name": "Musasa Project GBV Line",
+      "phone": "0808 0808",
+      "phoneDisplay": "0808 0808",
+      "text": null,
+      "chat": null,
+      "hours": "GBV support",
+      "emergency": "999"
+    },
+    {
+      "id": "na-gbv-hotline",
+      "region": "Africa",
+      "country": "Namibia",
+      "name": "GBV Hotline",
+      "phone": "106",
+      "phoneDisplay": "106",
+      "text": null,
+      "chat": null,
+      "hours": "GBV support",
+      "emergency": "10111"
+    },
+    {
+      "id": "cm-women-family",
+      "region": "Africa",
+      "country": "Cameroon",
+      "name": "Ministry of Women & Family Emergency Line",
+      "phone": "+237 222 23 25 50",
+      "phoneDisplay": "+237 222 23 25 50",
+      "text": null,
+      "chat": null,
+      "hours": "Emergency line",
+      "emergency": "117"
+    },
+    {
+      "id": "cd-synergie-femmes",
+      "region": "Africa",
+      "country": "DR Congo",
+      "name": "Synergie des Femmes",
+      "phone": "+243 818 500 033",
+      "phoneDisplay": "+243 818 500 033",
+      "text": null,
+      "chat": null,
+      "hours": "Support hotline",
+      "emergency": "117"
+    },
+    {
+      "id": "td-afjt",
+      "region": "Africa",
+      "country": "Chad",
+      "name": "AFJT",
+      "phone": "+235 66 77 50 35",
+      "phoneDisplay": "+235 66 77 50 35",
+      "text": null,
+      "chat": null,
+      "hours": "Support hotline",
+      "emergency": "17"
+    },
+    {
+      "id": "cf-afjc",
+      "region": "Africa",
+      "country": "Central African Republic",
+      "name": "AFJC",
+      "phone": "+236 725 414 41",
+      "phoneDisplay": "+236 725 414 41",
+      "text": null,
+      "chat": null,
+      "hours": "Support hotline",
+      "emergency": "117"
+    },
+    {
+      "id": "global-directory",
+      "region": "Global",
+      "country": "Find a local helpline",
+      "name": "Find A Helpline (verified global directory)",
+      "phone": null,
+      "phoneDisplay": "No single number — search by country",
+      "text": null,
+      "chat": "https://findahelpline.com",
+      "hours": "Directory, always available",
+      "emergency": null
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-metoo",
+      "name": "#MeToo",
+      "region": "Global",
+      "yearStarted": 2017,
+      "summary": "A global reckoning against sexual harassment and assault that began spreading widely in the US entertainment industry and grew into an international movement across dozens of countries.",
+      "tag": "Movement"
+    },
+    {
+      "id": "evt-niunamenos",
+      "name": "Ni Una Menos",
+      "region": "Americas",
+      "yearStarted": 2015,
+      "summary": "Beginning in Argentina, this movement against femicide spread across Latin America, mobilizing mass marches in Chile, Peru, Uruguay, and beyond.",
+      "tag": "Movement"
+    },
+    {
+      "id": "evt-totalshutdown",
+      "name": "#TotalShutdown",
+      "region": "Africa",
+      "yearStarted": 2018,
+      "summary": "A South African women-led movement that organized national marches and a memorandum of demands to the government over gender-based violence and femicide.",
+      "tag": "Movement"
+    },
+    {
+      "id": "evt-aminext",
+      "name": "#AmINext",
+      "region": "Africa",
+      "yearStarted": 2019,
+      "summary": "Sparked after high-profile murders of young women in South Africa, this hashtag became a rallying cry and led to nationwide protests demanding government action on femicide.",
+      "tag": "Movement"
+    },
+    {
+      "id": "evt-16days",
+      "name": "16 Days of Activism Against Gender-Based Violence",
+      "region": "Global",
+      "yearStarted": 1991,
+      "summary": "An annual UN-backed international campaign running from 25 November (International Day for the Elimination of Violence against Women) to 10 December (Human Rights Day).",
+      "tag": "Campaign"
+    },
+    {
+      "id": "evt-womensmarch",
+      "name": "Women's March",
+      "region": "Americas",
+      "yearStarted": 2017,
+      "summary": "Beginning as a single-day protest in Washington, D.C., it grew into one of the largest single-day demonstrations in US history and inspired sister marches worldwide.",
+      "tag": "Movement"
+    },
+    {
+      "id": "evt-reclaim",
+      "name": "Reclaim These Streets",
+      "region": "Europe",
+      "yearStarted": 2021,
+      "summary": "Formed in the UK after the murder of Sarah Everard, this grassroots movement organized vigils and campaigns for women's safety in public spaces.",
+      "tag": "Movement"
+    },
+    {
+      "id": "evt-justiceforuwa",
+      "name": "#JusticeForUwa",
+      "region": "Africa",
+      "yearStarted": 2020,
+      "summary": "A Nigerian movement demanding justice and reform after the murder of a young student, which reignited national conversation on sexual violence and impunity.",
+      "tag": "Movement"
+    }
+  ],
+  "stats": {
+    "sourceNote": "Figures below are widely cited global estimates from WHO and UN Women, shown for awareness only — they are not live or real-time data.",
+    "items": [
+      {
+        "id": "stat-1in3",
+        "label": "of women worldwide have experienced physical or sexual violence in their lifetime",
+        "value": "1 in 3",
+        "source": "WHO, Violence against women (global estimate)"
+      },
+      {
+        "id": "stat-partner",
+        "label": "of intimate partner violence cases go unreported to any authority or service",
+        "value": "Majority",
+        "source": "UN Women, Facts and figures: Ending violence against women"
+      },
+      {
+        "id": "stat-femicide",
+        "label": "women and girls are killed by a partner or family member every single day, globally",
+        "value": "~140",
+        "source": "UNODC / UN Women, Femicide/gender-related killings estimate"
+      },
+      {
+        "id": "stat-africa",
+        "label": "of women in sub-Saharan Africa have experienced intimate partner violence",
+        "value": "33%",
+        "source": "WHO, Violence against women regional estimates"
+      },
+      {
+        "id": "stat-economic",
+        "label": "cost of violence against women globally in lost economic output",
+        "value": "$1.5 trillion",
+        "source": "World Bank, Economic costs of violence against women"
+      },
+      {
+        "id": "stat-covid",
+        "label": "increase in domestic violence calls during COVID-19 lockdowns in some countries",
+        "value": "25-30%",
+        "source": "UN Women, Shadow pandemic: Violence against women during COVID-19"
+      }
+    ]
+  },
+  "stories": [
+    {
+      "id": "story-seed-1",
+      "displayName": "Anonymous, 27",
+      "region": "Africa",
+      "title": "I called the helpline, and someone actually answered",
+      "body": "It took me two years to make the call. When I finally did, a social worker walked me through my options without ever telling me what to do. That call was the first step toward getting my life back.",
+      "approved": true,
+      "createdAt": "2026-03-08T09:00:00.000Z"
+    },
+    {
+      "id": "story-seed-2",
+      "displayName": "Anonymous, 34",
+      "region": "Europe",
+      "title": "My sister noticed before I did",
+      "body": "I didn't have the words for what was happening to me. My sister did. She sat with me while I made the call to the helpline, and she never once made me feel small for staying as long as I did.",
+      "approved": true,
+      "createdAt": "2026-01-15T09:00:00.000Z"
+    },
+    {
+      "id": "story-seed-3",
+      "displayName": "Anonymous, 22",
+      "region": "Americas",
+      "title": "Marching for the ones who couldn't",
+      "body": "I went to my first march after a friend was killed by her partner. I keep going back because the numbers haven't changed enough yet — but the crowds keep getting louder.",
+      "approved": true,
+      "createdAt": "2026-05-01T09:00:00.000Z"
+    },
+    {
+      "id": "story-b3c84466-3adc-4c60-95b9-c6fe91e0347f",
+      "displayName": "Anonymous",
+      "region": "Global",
+      "title": "rape",
+      "body": "i was rape by a friend of mine",
+      "approved": false,
+      "createdAt": "2026-07-20T10:59:31.236Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "report-bee45d31-f7c7-4d70-b122-6994140b14b5",
+      "region": "Africa",
+      "category": "domestic_violence",
+      "createdAt": "2026-07-18T09:09:27.205Z"
+    }
+  ]
+}
